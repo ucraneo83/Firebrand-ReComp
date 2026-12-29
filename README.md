@@ -15,3 +15,8 @@ What this project adds was built with Claude, from Anthropic, under the maintain
 
 Related: [Gargoyle's Quest DX](https://github.com/ucraneo83/Gargoyles-Quest-DX),
 [Demon's Crest mod](https://github.com/ucraneo83/demons-crest-mod).
+
+## Licence
+
+What this project adds is licensed under PolyForm Noncommercial 1.0.0; see [LICENSE](LICENSE).
+Other people's work keeps its own terms.

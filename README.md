@@ -5,6 +5,10 @@ Gargoyle's Quest, Gargoyle's Quest II and Demon's Crest, by static recompilation
 
 **Status: planning. Nothing is built or playable from this repository.** See [PLAN.md](PLAN.md).
 
+## AI disclosure
+
+What this project adds was written with Claude, an AI model from Anthropic, under the maintainer's supervision.
+
 ## Built on the work of others
 
 - [snesrecomp](https://github.com/mstan/snesrecomp), [nesrecomp](https://github.com/RetroPortingToolKit/nesrecomp)

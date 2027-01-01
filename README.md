@@ -1,9 +1,13 @@
 # Firebrand ReComp
 
-A plan for native Windows / Steam Deck versions of the three Firebrand (Red Arremer) games:
-Gargoyle's Quest, Gargoyle's Quest II and Demon's Crest, by static recompilation.
+The starting plan for native versions of the three Firebrand (Red Arremer) games by static recompilation. The work now
+lives in one repository per game:
 
-**Status: planning. Nothing is built or playable from this repository.** See [PLAN.md](PLAN.md).
+- [Gargoyle's Quest](https://github.com/ucraneo83/GargoylesQuest-FirebrandReComp): Windows, Steam Deck and Android.
+- [Gargoyle's Quest II](https://github.com/ucraneo83/GargoylesQuest2-FirebrandReComp): in development.
+- [Demon's Crest](https://github.com/ucraneo83/DemonsCrest-FirebrandReComp): Windows, Steam Deck and Android.
+
+This repository holds the original plan only: see [PLAN.md](PLAN.md).
 
 ## AI disclosure
 
